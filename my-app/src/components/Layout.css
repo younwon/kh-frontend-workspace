@@ -1,0 +1,59 @@
+/* 헤더 & 네비게이션 */
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  padding: 16px 32px;
+  background-color: #ffffff;
+  border-bottom: 1px solid #eaeaea;
+}
+
+.nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 12px;
+}
+
+.nav a {
+  background: none;
+  border: none;
+  padding: 8px 14px;
+  font-size: 15px;
+  font-weight: 600;
+  color: #555;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.nav a:hover {
+  background-color: #f3f4f6;
+  color: #111;
+}
+
+/* 푸터 */
+.footer {
+  margin-top: 80px;
+  padding: 24px 32px;
+  background-color: #f9fafb;
+  border-top: 1px solid #eaeaea;
+  text-align: center;
+  font-size: 14px;
+  color: #888;
+}
+
+/* 홈 화면 */
+.home {
+  max-width: 720px;
+  margin: 80px auto;
+  padding: 0 24px;
+  text-align: center;
+}
+
+.home h1 {
+  font-size: 28px;
+  margin-bottom: 12px;
+}
+
+.home p {
+  color: #666;
+}
