@@ -1,11 +1,11 @@
 import { Outlet } from "react-router-dom";
 import { Footer } from "./Footer";
-import { Header } from "./header";
+import { Header } from "./Header";
 
-export function Layout({ user, setUser }) {
+export function Layout() {
   return (
     <>
-      <Header user={user} setUser={setUser} />
+      <Header />
 
       <main>
         <Outlet />

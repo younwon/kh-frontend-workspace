@@ -9,19 +9,21 @@ import CHangePassword from "./features/member/ChangePassword";
 import { NotFound } from "./components/common/NotFound";
 import DeleteAccount from "./features/member/DeleteAccount";
 import BoardList from "./features/board/BoardList";
+import BoardDetail from "./features/board/BoardDetail";
 
 function App() {
   const [user, setUser] = useState(null);
 
   return (
     <Routes>
-      <Route element={<Layout user={user} setUser={setUser} />}>
+      <Route element={<Layout />}>
         <Route
           path="/"
           element={<div style={{ height: "400px" }}>메인페이지</div>}
         />
 
         <Route path="/boards" element={<BoardList />} />
+        <Route path="/boards/:boardNo" element={<BoardDetail />} />
         <Route path="/signup" element={<SignUp />} />
         <Route path="/login" element={<Login />} />
 
