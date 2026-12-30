@@ -5,6 +5,10 @@ import { Login } from "./features/member/Login";
 import { useState } from "react";
 import { MyPage } from "./features/member/Mypage";
 import { PrivateRoute } from "./components/common/PrivateRoute";
+import CHangePassword from "./features/member/ChangePassword";
+import { NotFound } from "./components/common/NotFound";
+import DeleteAccount from "./features/member/DeleteAccount";
+import BoardList from "./features/board/BoardList";
 
 function App() {
   const [user, setUser] = useState(null);
@@ -16,12 +20,18 @@ function App() {
           path="/"
           element={<div style={{ height: "400px" }}>메인페이지</div>}
         />
+
+        <Route path="/boards" element={<BoardList />} />
         <Route path="/signup" element={<SignUp />} />
         <Route path="/login" element={<Login />} />
 
         <Route element={<PrivateRoute />}>
           <Route path="/mypage" element={<MyPage />} />
+          <Route path="/password" element={<CHangePassword />} />
+          <Route path="/delete" element={<DeleteAccount />} />
         </Route>
+
+        <Route path="*" element={<NotFound />} />
       </Route>
     </Routes>
   );

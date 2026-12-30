@@ -1,7 +1,10 @@
 import { useState } from "react";
 import { signUp } from "./memberApi";
+import { useNavigate } from "react-router-dom";
 
 export function SignUp() {
+  const navi = useNavigate();
+
   const [memberId, setMemberId] = useState("");
   const [memberPwd, setMemberPwd] = useState("");
   const [memberName, setMemberName] = useState("");
@@ -15,6 +18,7 @@ export function SignUp() {
     signUp({ memberId, memberPwd, memberName })
       .then(() => {
         alert("가입 추가해");
+        navi("/");
       })
       .catch((err) => console.log(err.response))
       .finally(() => {

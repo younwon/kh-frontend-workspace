@@ -12,12 +12,15 @@ export function Header() {
       <nav>
         <a onClick={() => navi("/boards")}>게시판</a>
 
-        {user ? (
+        {!check && user && (
           <>
+            <a onClick={() => navi("/password")}>비밀번호변경</a>
+            <a onClick={() => navi("/delete")}>탈퇴하기</a>
             <button onClick={logout}>로그아웃</button>
-            <small>{user.memberName} 님</small>
           </>
-        ) : (
+        )}
+
+        {!check && !user && (
           <>
             <a onClick={() => navi("/signup")}>회원가입</a>
             <a onClick={() => navi("/login")}>로그인</a>
