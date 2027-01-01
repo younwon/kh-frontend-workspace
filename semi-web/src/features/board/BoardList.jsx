@@ -2,7 +2,7 @@ import { useEffect, useState } from "react";
 import { useAuth } from "../../context/AuthContext";
 import { getBoards } from "./boardApi";
 import { formatDate } from "../../util/formatDate";
-import { Link } from "react-router-dom";
+import { Link, useNavigate } from "react-router-dom";
 
 const BoardList = () => {
   const { user } = useAuth();
@@ -11,6 +11,7 @@ const BoardList = () => {
   const [message, setMessage] = useState("");
   const [loading, setLoading] = useState(true);
   const [hasMore, setHasMore] = useState(false);
+  const navi = useNavigate();
 
   useEffect(() => {
     getBoards(page)
@@ -43,7 +44,7 @@ const BoardList = () => {
 
       {user && (
         <p>
-          <button>작성하기</button>{" "}
+          <button onClick={() => navi("/boards/form")}>작성하기</button>{" "}
         </p>
       )}
 

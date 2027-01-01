@@ -80,6 +80,9 @@ const BoardDetail = () => {
 
       {isMine && (
         <p>
+          <button onClick={() => navi(`/boards/${boardNo}/form`)}>
+            수정하기
+          </button>
           <button type="reset" onClick={handleDelete}>
             삭제
           </button>

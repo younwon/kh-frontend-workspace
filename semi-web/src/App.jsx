@@ -10,6 +10,8 @@ import { NotFound } from "./components/common/NotFound";
 import DeleteAccount from "./features/member/DeleteAccount";
 import BoardList from "./features/board/BoardList";
 import BoardDetail from "./features/board/BoardDetail";
+import BoardForm from "./features/board/BoardForm";
+import Chat from "./features/chat/Chat";
 
 function App() {
   const [user, setUser] = useState(null);
@@ -17,10 +19,7 @@ function App() {
   return (
     <Routes>
       <Route element={<Layout />}>
-        <Route
-          path="/"
-          element={<div style={{ height: "400px" }}>메인페이지</div>}
-        />
+        <Route path="/" element={<Chat />} />
 
         <Route path="/boards" element={<BoardList />} />
         <Route path="/boards/:boardNo" element={<BoardDetail />} />
@@ -31,6 +30,8 @@ function App() {
           <Route path="/mypage" element={<MyPage />} />
           <Route path="/password" element={<CHangePassword />} />
           <Route path="/delete" element={<DeleteAccount />} />
+          <Route path="/boards/form" element={<BoardForm />} />
+          <Route path="/boards/:boardNo/form" element={<BoardForm />} />
         </Route>
 
         <Route path="*" element={<NotFound />} />
