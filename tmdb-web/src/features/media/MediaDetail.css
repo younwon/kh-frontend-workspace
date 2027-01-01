@@ -1,0 +1,124 @@
+/* 뒤로가기 버튼 */
+.btn-back {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 24px;
+  padding: 8px 16px;
+  font-size: 0.9rem;
+}
+
+/* 좌측 포스터 + 우측 정보 2단 카드 박스 */
+.detail-hero {
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  gap: 36px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 32px;
+}
+
+/* 좌측 포스터 영역 */
+.detail-poster {
+  width: 100%;
+  aspect-ratio: 2 / 3;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  background: #232836;
+}
+
+.detail-poster img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.detail-poster-empty {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--text-muted);
+  font-size: 0.9rem;
+}
+
+/* 우측 작품 정보 영역 */
+.detail-info h1 {
+  font-size: 2rem;
+  font-weight: 800;
+  line-height: 1.25;
+  margin-bottom: 6px;
+}
+
+.original-title {
+  color: var(--text-muted);
+  font-size: 0.95rem;
+  margin-bottom: 18px;
+}
+
+/* 구분 · 공개일 · 분량 · 평점 한 줄 배치 */
+.meta-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  font-size: 0.92rem;
+  color: var(--text-muted);
+  margin-bottom: 18px;
+}
+
+.meta-row .rating {
+  color: var(--star);
+  font-weight: 700;
+}
+
+/* 장르 뱃지 목록 */
+.genre-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 26px;
+}
+
+.genre-tag {
+  padding: 4px 12px;
+  border-radius: 999px;
+  background: #232838;
+  border: 1px solid var(--border);
+  font-size: 0.82rem;
+  color: var(--text);
+}
+
+/* 줄거리 */
+.overview-title {
+  font-size: 1rem;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.overview-text {
+  color: #d1d5db;
+  font-size: 0.96rem;
+  line-height: 1.75;
+}
+
+.detail-status {
+  margin-top: 40px;
+  text-align: center;
+  color: var(--text-muted);
+}
+
+/* 좁은 화면에서는 1단으로 배치 */
+@media (max-width: 900px) {
+  .detail-hero {
+    grid-template-columns: 1fr;
+    padding: 24px;
+  }
+
+  .detail-poster {
+    max-width: 240px;
+  }
+}

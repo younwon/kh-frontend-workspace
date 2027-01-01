@@ -1,0 +1,119 @@
+/* 4열 카드 그리드 */
+.media-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 28px 20px;
+}
+
+.media-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  overflow: hidden;
+  cursor: pointer;
+  transition:
+    transform 0.2s ease,
+    border-color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.media-card:hover {
+  transform: translateY(-6px);
+  border-color: #4b5563;
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.45);
+}
+
+/* 포스터 영역 (2:3 비율 고정) */
+.poster-box {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 2 / 3;
+  overflow: hidden;
+  background: #232836;
+}
+
+.poster-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.poster-empty {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--text-muted);
+  font-size: 0.9rem;
+}
+
+/* 좌측 상단 영화/TV 뱃지 */
+.type-badge {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  padding: 3px 8px;
+  border-radius: 6px;
+  background: rgba(15, 17, 23, 0.82);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  font-size: 0.72rem;
+  font-weight: 700;
+}
+
+/* 카드 하단 텍스트 영역 */
+.card-body {
+  padding: 14px 16px 16px;
+}
+
+.card-title {
+  font-size: 1rem;
+  font-weight: 700;
+  margin-bottom: 6px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.card-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 0.84rem;
+  color: var(--text-muted);
+}
+
+.rating {
+  color: var(--star);
+  font-weight: 700;
+}
+
+/* 하단 더보기 버튼 영역 */
+.more-wrap {
+  margin-top: 44px;
+  text-align: center;
+}
+
+.btn-more {
+  padding: 12px 36px;
+  font-size: 0.95rem;
+}
+
+.more-count {
+  margin-top: 10px;
+  font-size: 0.82rem;
+  color: var(--text-muted);
+}
+
+.status-msg {
+  margin-top: 24px;
+  text-align: center;
+  color: var(--text-muted);
+}
+
+/* 화면이 좁아지면 2열로 변경 */
+@media (max-width: 900px) {
+  .media-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
