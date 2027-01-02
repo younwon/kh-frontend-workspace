@@ -231,3 +231,14 @@ footer small {
     grid-template-columns: 1fr;
   }
 }
+
+/* 이 부분 추가: 작고 은은한 환영 문구 스타일 */
+.nav-welcome {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+.nav-welcome strong {
+  color: var(--text);
+  font-weight: 600;
+}

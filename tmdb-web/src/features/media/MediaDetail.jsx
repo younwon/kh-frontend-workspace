@@ -32,10 +32,6 @@ const MediaDetail = () => {
     return <p className="detail-status">{message}</p>;
   }
 
-  if (!media) {
-    return null;
-  }
-
   return (
     <section>
       <button className="btn-back" onClick={() => navi(-1)}>

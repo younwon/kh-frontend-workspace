@@ -1,0 +1,70 @@
+/* 로그인·회원가입 공통 카드 박스 */
+.auth-box {
+  max-width: 420px;
+  margin: 48px auto;
+  padding: 36px 32px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+}
+
+.auth-box h1 {
+  font-size: 1.6rem;
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+/* 에러 메시지 박스 */
+.auth-error {
+  padding: 10px 14px;
+  margin-bottom: 16px;
+  border-radius: 8px;
+  background: rgba(229, 9, 20, 0.12);
+  border: 1px solid rgba(229, 9, 20, 0.4);
+  color: #fca5a5;
+  font-size: 0.9rem;
+}
+
+/* 카드 내부 입력창이 가로 전체를 채우도록 조정 */
+.auth-form input {
+  max-width: 100%;
+  background: var(--bg);
+}
+
+/* 빨간색 포인트 제출 버튼 */
+.btn-submit {
+  width: 100%;
+  margin-top: 24px;
+  padding: 12px;
+  border: none;
+  background: var(--accent);
+  color: #fff;
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+.btn-submit:hover {
+  background: var(--accent-hover);
+}
+
+/* 하단 페이지 이동 안내 */
+.auth-footer {
+  margin-top: 20px;
+  text-align: center;
+  font-size: 0.9rem;
+  color: var(--text-muted);
+}
+
+.auth-footer a {
+  color: var(--text);
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+/* 각 입력창 아래 유효성 검증 에러 문구 */
+.field-error {
+  margin-top: 6px;
+  font-size: 0.83rem;
+  color: #fca5a5;
+}

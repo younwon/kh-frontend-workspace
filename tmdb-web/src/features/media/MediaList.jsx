@@ -72,7 +72,6 @@ const MediaList = () => {
                 </div>
               </p>
             </div>
-            <hr />
           </article>
         ))}
       </section>
